@@ -36,10 +36,10 @@ int main(void) {
   displayFillScreen(&display, RGB_BLACK);
   
   //startup
-
   displayDrawFrame(&display, startup_rgb565);
   sleep_msec(4500);
-  //initializes home screen
+  
+  //initializes Main menu
   displayDrawFrame(&display, baselayer_rgb565);
   int cursorPos = 0;
   drawCursor(cursorPos, &display, RGB_WHITE);
